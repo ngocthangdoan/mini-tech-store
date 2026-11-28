@@ -1,0 +1,88 @@
+.card-checkout-wrapper {
+  border: var(--border-box);
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.delivery-date {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  padding: 15px 0;
+}
+
+.info-checkout-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.info-title-quantity {
+  font-size: 1rem;
+}
+
+.info-item {
+  display: flex;
+  gap: 10px;
+}
+
+.info-item img {
+  height: 100px;
+}
+.info-name {
+  font-weight: 600;
+  padding-bottom: 7px;
+}
+
+.info-price {
+  font-weight: 600;
+  padding-bottom: 7px;
+}
+
+.info-quantity-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding-right: 5px;
+}
+.input-quantity {
+  width: 46px;
+  font-size: 1rem;
+  padding-left: 5px;
+  height: 24px;
+}
+.hidden {
+  display: none;
+}
+
+.info-delivery-title {
+  font-weight: 600;
+}
+
+.btn-save, .btn-update, .btn-delete {
+  height: 24px;
+  border: none;
+  color: var(--primary-color);
+  background: none;
+  font-size: 1rem;
+  user-select: none;
+  cursor: pointer;
+}
+
+.btn-save:hover, .btn-update:hover, .btn-delete:hover {
+  color: var(--primary-color-hover);
+}
+
+.info-delivery {
+  padding-right: 20px;
+}
+.delivery-option-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+}
+
+.detail-shipping div:nth-child(1) {
+  margin-bottom: 5px;
+}

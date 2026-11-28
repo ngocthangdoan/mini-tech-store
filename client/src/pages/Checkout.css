@@ -1,0 +1,25 @@
+.checkout {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.main-checkout {
+  margin-left: 10px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.main-checkout h2 {
+  margin-bottom: 15px;
+}
+.main-container {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 15px;
+}
+
+.cards-checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

@@ -1,0 +1,146 @@
+.header-container {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 15px;
+  background: var(--primary-color);
+  color: #fff;
+  gap: 20px;
+  /* position: fixed; */
+  left: 0;
+  top: 0;
+  width: 100%;
+}
+
+.header-logo {
+  margin: 5px 0px;
+  padding: 0 5px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+  user-select: none;
+  color: white;
+}
+
+.image-logo {
+  background: none;
+  border: none;
+}
+.image-logo img {
+  width: 60px;
+  height: 100%;
+}
+
+.text-logo {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.search-header {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  flex: 1;
+  min-width: 100px;
+  max-width: 800px;
+}
+
+.search-header .search-input {
+  font-size: 1rem;
+  min-width: 100px;
+  padding: 5px 5px;
+  outline: none;
+  height: 34px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+  flex: 1;
+}
+
+.search-header .search-button {
+  background: rgb(131, 174, 249);
+  padding: 5px 5px;
+  width: 38px;
+  height: 34px;
+  border-radius: 0 5px 5px 0;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  flex: 0;
+}
+.search-header .search-icon {
+  background: none;
+  color: #fff;
+}
+
+.cart-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0;
+  user-select: none;
+}
+
+.checkout-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border: 1px solid transparent;
+  padding: 0 5px;
+}
+
+.order-header {
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+  padding: 14px 5px;
+  cursor: pointer;
+}
+
+.cart-icon {
+  height: 40px;
+  width: 40px;
+  padding: 3px 0;
+}
+
+.cart-quantity {
+  position: absolute;
+  color: rgb(52, 107, 236);
+  z-index: 10;
+  top: 7px;
+  left: 21px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.text-cart {
+  padding: 0px 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.header-logo:hover,
+.order-header:hover,
+.checkout-header:hover {
+  border: 1px solid white;
+}
+
+@media (max-width: 768px) {
+  .text-logo {
+    display: none;
+  }
+}

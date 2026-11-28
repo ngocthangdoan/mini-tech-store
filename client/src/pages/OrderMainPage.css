@@ -1,0 +1,64 @@
+.order-page-container {
+  padding-top: 83px;
+  max-width: min(1100px, 85%);
+  margin: 0 auto;
+}
+.order-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+.order-card-wrapper {
+  border: var(--border-box);
+}
+.order-details .card-header {
+  display: grid;
+  grid-template-columns: 180px 1.2fr 1fr;
+  padding: 20px 20px;
+  border-bottom: var(--border-box);
+}
+
+.order-details .card-header .row1 {
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 20px;
+}
+.order-details .card-body .order-item-wrapper img {
+  height: 100px;
+  object-fit: contain;
+}
+
+.order-item-wrapper {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+}
+
+.order-item-details {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+
+.order-item-info .name {
+  font-weight: bold;
+  padding-bottom: 7px;
+}
+
+.order-item-info .deliveredDate {
+  padding-bottom: 7px;
+}
+
+@media (max-width: 768px) {
+  .order-item-details {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+}

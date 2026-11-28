@@ -1,0 +1,11 @@
+:root {
+  --primary-color: rgb(52, 107, 236);
+  --primary-color-hover: rgb(3, 48, 152);
+  --secondary-color: #6c757d;
+  --secondary-color-hover: #8f969c;
+  --border-box: 1px solid rgb(203, 200, 200);
+}
+
+a {
+  text-decoration: none;
+}
